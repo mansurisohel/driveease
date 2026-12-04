@@ -1,0 +1,620 @@
+[
+  {
+    "brand": "Maruti Suzuki",
+    "model": "Swift Dzire",
+    "year": 2024,
+    "category": "Sedan",
+    "seatingCapacity": 5,
+    "fuelType": "Petrol",
+    "transmission": "Automatic",
+    "pricePerDay": 6800,
+    "pricePerHour": 450,
+    "location": "Mumbai",
+    "availability": true,
+    "rating": 4.7,
+    "reviewCount": 238,
+    "description": "India's favourite compact sedan — fuel-efficient, reliable, and perfect for city drives as well as highway cruising. Comes with Apple CarPlay and a reverse camera.",
+    "features": [
+      "Apple CarPlay",
+      "Auto AC",
+      "Reverse Camera",
+      "ABS + EBD"
+    ],
+    "legacyId": "1",
+    "sortOrder": 0,
+    "image": {
+      "url": "/cars/s-1.png",
+      "publicId": ""
+    }
+  },
+  {
+    "brand": "Maruti Suzuki",
+    "model": "Ertiga",
+    "year": 2023,
+    "category": "MPV",
+    "seatingCapacity": 7,
+    "fuelType": "CNG",
+    "transmission": "Manual",
+    "pricePerDay": 5200,
+    "pricePerHour": 550,
+    "location": "Hyderabad",
+    "availability": true,
+    "rating": 4.5,
+    "reviewCount": 310,
+    "description": "India's go-to family MPV. CNG efficiency, 7 spacious seats, and a roomy cabin make it the ideal choice for families and group road trips across the country.",
+    "features": [
+      "7 Seats",
+      "CNG Efficient",
+      "SmartPlay Studio",
+      "Rear AC Vents"
+    ],
+    "legacyId": "2",
+    "sortOrder": 1,
+    "image": {
+      "url": "/cars/s-2.png",
+      "publicId": ""
+    }
+  },
+  {
+    "brand": "Hyundai",
+    "model": "Creta",
+    "year": 2024,
+    "category": "SUV",
+    "seatingCapacity": 5,
+    "fuelType": "Diesel",
+    "transmission": "Automatic",
+    "pricePerDay": 4800,
+    "pricePerHour": 750,
+    "location": "Delhi",
+    "availability": true,
+    "rating": 4.8,
+    "reviewCount": 195,
+    "description": "India's best-selling SUV. A commanding road presence, premium interiors, panoramic sunroof, and a refined diesel powertrain make it perfect for long journeys.",
+    "features": [
+      "Panoramic Sunroof",
+      "Ventilated Seats",
+      "BOSE Audio",
+      "BlueLink Connected"
+    ],
+    "legacyId": "3",
+    "sortOrder": 2,
+    "image": {
+      "url": "/cars/s-3.png",
+      "publicId": ""
+    }
+  },
+  {
+    "brand": "Hyundai",
+    "model": "Verna",
+    "year": 2024,
+    "category": "Sedan",
+    "seatingCapacity": 5,
+    "fuelType": "Petrol",
+    "transmission": "Automatic",
+    "pricePerDay": 4000,
+    "pricePerHour": 620,
+    "location": "Chennai",
+    "availability": true,
+    "rating": 4.6,
+    "reviewCount": 143,
+    "description": "The all-new Hyundai Verna redefines the premium sedan segment in India with its bold styling, ADAS safety suite, and connected car features.",
+    "features": [
+      "ADAS Pack",
+      "Ventilated Seats",
+      "Digital Cluster",
+      "Wireless CarPlay"
+    ],
+    "legacyId": "4",
+    "sortOrder": 3,
+    "image": {
+      "url": "/cars/s-4.png",
+      "publicId": ""
+    }
+  },
+  {
+    "brand": "Tata",
+    "model": "Nexon EV",
+    "year": 2024,
+    "category": "Electric",
+    "seatingCapacity": 5,
+    "fuelType": "Electric",
+    "transmission": "Automatic",
+    "pricePerDay": 2800,
+    "location": "Bengaluru",
+    "availability": true,
+    "rating": 4.6,
+    "reviewCount": 142,
+    "description": "India's most popular electric SUV with a 465 km range per charge and fast charging support. Perfect for eco-conscious travellers who don't want to compromise on style.",
+    "features": [
+      "465 km Range",
+      "Fast Charging",
+      "Sunroof",
+      "ZConnect App"
+    ],
+    "legacyId": "5",
+    "sortOrder": 4,
+    "image": {
+      "url": "/cars/s-5.png",
+      "publicId": ""
+    }
+  },
+  {
+    "brand": "Tata",
+    "model": "Safari",
+    "year": 2024,
+    "category": "SUV",
+    "seatingCapacity": 7,
+    "fuelType": "Diesel",
+    "transmission": "Automatic",
+    "pricePerDay": 5800,
+    "pricePerHour": 900,
+    "location": "Pune",
+    "availability": true,
+    "rating": 4.7,
+    "reviewCount": 118,
+    "description": "The Tata Safari is built for adventures. A premium 7-seater SUV with a commanding stance, panoramic sunroof, JBL sound system, and a robust diesel engine.",
+    "features": [
+      "Panoramic Sunroof",
+      "JBL Audio",
+      "7 Seats",
+      "2.0L Diesel"
+    ],
+    "legacyId": "6",
+    "sortOrder": 5,
+    "image": {
+      "url": "/cars/s-6.png",
+      "publicId": ""
+    }
+  },
+  {
+    "brand": "Mahindra",
+    "model": "XUV700",
+    "year": 2024,
+    "category": "SUV",
+    "seatingCapacity": 7,
+    "fuelType": "Petrol",
+    "transmission": "Automatic",
+    "pricePerDay": 4500,
+    "location": "Mumbai",
+    "availability": true,
+    "rating": 4.9,
+    "reviewCount": 87,
+    "description": "Mahindra's flagship SUV packed with class-leading tech. ADAS safety, stunning panoramic sunroof, Sony 3D audio, and 200 PS of punchy performance.",
+    "features": [
+      "ADAS Suite",
+      "Panoramic Sunroof",
+      "Sony 3D Audio",
+      "AdrenoX System"
+    ],
+    "legacyId": "7",
+    "sortOrder": 6,
+    "image": {
+      "url": "/cars/s-7.png",
+      "publicId": ""
+    }
+  },
+  {
+    "brand": "Mahindra",
+    "model": "Scorpio-N",
+    "year": 2023,
+    "category": "SUV",
+    "seatingCapacity": 7,
+    "fuelType": "Diesel",
+    "transmission": "Manual",
+    "pricePerDay": 3500,
+    "location": "Jaipur",
+    "availability": true,
+    "rating": 4.6,
+    "reviewCount": 204,
+    "description": "The Mahindra Scorpio-N is a true Indian icon — rugged, powerful, and built for both city roads and off-road adventures. A legend reimagined.",
+    "features": [
+      "4WD Option",
+      "Meridian Audio",
+      "7 Seats",
+      "Off-Road Ready"
+    ],
+    "legacyId": "8",
+    "sortOrder": 7,
+    "image": {
+      "url": "/cars/s-8.png",
+      "publicId": ""
+    }
+  },
+  {
+    "brand": "Honda",
+    "model": "City e:HEV",
+    "year": 2024,
+    "category": "Sedan",
+    "seatingCapacity": 5,
+    "fuelType": "Hybrid",
+    "transmission": "Automatic",
+    "pricePerDay": 3800,
+    "pricePerHour": 600,
+    "location": "Chennai",
+    "availability": true,
+    "rating": 4.7,
+    "reviewCount": 173,
+    "description": "The most fuel-efficient sedan in its class. Honda's self-charging hybrid technology delivers outstanding mileage with the Honda Sensing safety suite.",
+    "features": [
+      "Honda Sensing",
+      "Self-Charging Hybrid",
+      "LaneWatch",
+      "Wireless CarPlay"
+    ],
+    "legacyId": "9",
+    "sortOrder": 8,
+    "image": {
+      "url": "/cars/s-9.png",
+      "publicId": ""
+    }
+  },
+  {
+    "brand": "Toyota",
+    "model": "Innova Crysta",
+    "year": 2023,
+    "category": "MPV",
+    "seatingCapacity": 7,
+    "fuelType": "Diesel",
+    "transmission": "Automatic",
+    "pricePerDay": 3800,
+    "location": "Kolkata",
+    "availability": true,
+    "rating": 4.8,
+    "reviewCount": 289,
+    "description": "The gold standard of Indian MPVs. Unmatched Toyota reliability, luxurious captain seats, dual-zone climate control, and a powerful diesel engine.",
+    "features": [
+      "Captain Seats",
+      "Dual Zone AC",
+      "Toyota Safety Sense",
+      "2.4L Diesel"
+    ],
+    "legacyId": "10",
+    "sortOrder": 9,
+    "image": {
+      "url": "/cars/s-10.png",
+      "publicId": ""
+    }
+  },
+  {
+    "brand": "Renault",
+    "model": "Duster",
+    "year": 2023,
+    "category": "SUV",
+    "seatingCapacity": 5,
+    "fuelType": "Diesel",
+    "transmission": "Manual",
+    "pricePerDay": 4200,
+    "pricePerHour": 650,
+    "location": "Goa",
+    "availability": false,
+    "rating": 4.4,
+    "reviewCount": 155,
+    "description": "The Renault Duster is a rugged adventure SUV built for Indian roads. High ground clearance, strong diesel punch, and a comfortable ride for long highway tours.",
+    "features": [
+      "All-Terrain Tyres",
+      "High Ground Clearance",
+      "MediaNav System",
+      "Hill Descent"
+    ],
+    "legacyId": "11",
+    "sortOrder": 10,
+    "image": {
+      "url": "/cars/s-11.png",
+      "publicId": ""
+    }
+  },
+  {
+    "brand": "BMW",
+    "model": "3 Series",
+    "year": 2024,
+    "category": "Luxury",
+    "seatingCapacity": 5,
+    "fuelType": "Petrol",
+    "transmission": "Automatic",
+    "pricePerDay": 12000,
+    "pricePerHour": 1800,
+    "location": "Mumbai",
+    "availability": true,
+    "rating": 4.9,
+    "reviewCount": 67,
+    "description": "The BMW 3 Series — the definitive sports sedan. Twin-turbocharged engine, driver-focused cockpit, and BMW's iconic kidney grille make this an unforgettable experience.",
+    "features": [
+      "M Sport Package",
+      "Harman Kardon Audio",
+      "Heads-Up Display",
+      "Heated Seats"
+    ],
+    "legacyId": "12",
+    "sortOrder": 11,
+    "image": {
+      "url": "/cars/s-12.png",
+      "publicId": ""
+    }
+  },
+  {
+    "brand": "BMW",
+    "model": "X5",
+    "year": 2024,
+    "category": "Luxury",
+    "seatingCapacity": 7,
+    "fuelType": "Petrol",
+    "transmission": "Automatic",
+    "pricePerDay": 15000,
+    "pricePerHour": 2200,
+    "location": "Delhi",
+    "availability": true,
+    "rating": 4.8,
+    "reviewCount": 45,
+    "description": "The BMW X5 blends SAV performance with ultimate luxury. xDrive AWD, panoramic sky lounge roof, massaging seats, and Bowers & Wilkins surround sound.",
+    "features": [
+      "xDrive AWD",
+      "Panoramic Roof",
+      "Massaging Seats",
+      "B&W Audio"
+    ],
+    "legacyId": "13",
+    "sortOrder": 12,
+    "image": {
+      "url": "/cars/s-13.png",
+      "publicId": ""
+    }
+  },
+  {
+    "brand": "Mercedes-Benz",
+    "model": "C-Class",
+    "year": 2024,
+    "category": "Luxury",
+    "seatingCapacity": 5,
+    "fuelType": "Petrol",
+    "transmission": "Automatic",
+    "pricePerDay": 13000,
+    "pricePerHour": 2000,
+    "location": "Bengaluru",
+    "availability": true,
+    "rating": 4.9,
+    "reviewCount": 58,
+    "description": "The Mercedes-Benz C-Class is the epitome of German luxury. MBUX Hyperscreen, AMG body styling, and a silky inline-4 turbo that makes every drive special.",
+    "features": [
+      "MBUX Hyperscreen",
+      "AMG Line",
+      "Burmester Audio",
+      "Air Fragrance"
+    ],
+    "legacyId": "14",
+    "sortOrder": 13,
+    "image": {
+      "url": "/cars/s-14.png",
+      "publicId": ""
+    }
+  },
+  {
+    "brand": "Mercedes-Benz",
+    "model": "GLC 300",
+    "year": 2024,
+    "category": "Luxury",
+    "seatingCapacity": 5,
+    "fuelType": "Petrol",
+    "transmission": "Automatic",
+    "pricePerDay": 14500,
+    "pricePerHour": 2100,
+    "location": "Hyderabad",
+    "availability": true,
+    "rating": 4.8,
+    "reviewCount": 39,
+    "description": "The GLC 300 combines the practicality of an SUV with Mercedes-Benz luxury. Panoramic roof, AMG equipment line, 4MATIC all-wheel drive, and MBUX infotainment.",
+    "features": [
+      "4MATIC AWD",
+      "Panoramic Roof",
+      "MBUX",
+      "Night Package"
+    ],
+    "legacyId": "15",
+    "sortOrder": 14,
+    "image": {
+      "url": "/cars/s-15.png",
+      "publicId": ""
+    }
+  },
+  {
+    "brand": "Audi",
+    "model": "A6",
+    "year": 2024,
+    "category": "Luxury",
+    "seatingCapacity": 5,
+    "fuelType": "Petrol",
+    "transmission": "Automatic",
+    "pricePerDay": 13500,
+    "pricePerHour": 2000,
+    "location": "Mumbai",
+    "availability": false,
+    "rating": 4.7,
+    "reviewCount": 52,
+    "description": "The Audi A6 is the perfect executive sedan — quattro AWD, Virtual Cockpit Plus, Bang & Olufsen 3D sound, and a 3.0L TFSI engine with electrified performance.",
+    "features": [
+      "quattro AWD",
+      "Virtual Cockpit Plus",
+      "B&O 3D Sound",
+      "Matrix LED"
+    ],
+    "legacyId": "16",
+    "sortOrder": 15,
+    "image": {
+      "url": "/cars/s-16.png",
+      "publicId": ""
+    }
+  },
+  {
+    "brand": "Rolls-Royce",
+    "model": "Ghost",
+    "year": 2024,
+    "category": "Ultra Luxury",
+    "seatingCapacity": 4,
+    "fuelType": "Petrol",
+    "transmission": "Automatic",
+    "pricePerDay": 98000,
+    "pricePerHour": 14000,
+    "location": "Mumbai",
+    "availability": true,
+    "rating": 5,
+    "reviewCount": 12,
+    "description": "The Rolls-Royce Ghost is the pinnacle of automotive luxury. Featuring hand-stitched leather, a starlight headliner, and a whisper-quiet 6.75L twin-turbo V12, this is the ultimate statement vehicle for India's most discerning occasions.",
+    "features": [
+      "Starlight Headliner",
+      "Champagne Cooler",
+      "Bespoke Audio",
+      "Massaging Seats"
+    ],
+    "isPremium": true,
+    "legacyId": "P1",
+    "sortOrder": 16,
+    "image": {
+      "url": "/cars/p-1.png",
+      "publicId": ""
+    }
+  },
+  {
+    "brand": "Bentley",
+    "model": "Continental GT",
+    "year": 2024,
+    "category": "Ultra Luxury",
+    "seatingCapacity": 4,
+    "fuelType": "Petrol",
+    "transmission": "Automatic",
+    "pricePerDay": 85000,
+    "pricePerHour": 12000,
+    "location": "Delhi",
+    "availability": true,
+    "rating": 4.9,
+    "reviewCount": 18,
+    "description": "The Bentley Continental GT blends grand touring performance with handcrafted British luxury. Its 6.0L W12 engine produces 635 hp, covering 0–100 km/h in just 3.7 seconds. Perfect for that unforgettable drive.",
+    "features": [
+      "W12 Engine",
+      "Naim Audio",
+      "Rotating Display",
+      "Heated/Ventilated Seats"
+    ],
+    "isPremium": true,
+    "legacyId": "P2",
+    "sortOrder": 17,
+    "image": {
+      "url": "/cars/p-2.png",
+      "publicId": ""
+    }
+  },
+  {
+    "brand": "Lamborghini",
+    "model": "Urus",
+    "year": 2024,
+    "category": "Ultra Luxury",
+    "seatingCapacity": 5,
+    "fuelType": "Petrol",
+    "transmission": "Automatic",
+    "pricePerDay": 95000,
+    "pricePerHour": 13500,
+    "location": "Mumbai",
+    "availability": true,
+    "rating": 4.9,
+    "reviewCount": 9,
+    "description": "The Lamborghini Urus is the world's most powerful Super SUV. With a 4.0L twin-turbo V8 producing 666 hp, it does 0–100 in 3.6 seconds. It's the perfect blend of everyday practicality and supercar drama.",
+    "features": [
+      "666hp V8",
+      "Akrapovic Exhaust",
+      "Night Vision",
+      "Carbon Ceramic Brakes"
+    ],
+    "isPremium": true,
+    "legacyId": "P3",
+    "sortOrder": 18,
+    "image": {
+      "url": "/cars/p-3.png",
+      "publicId": ""
+    }
+  },
+  {
+    "brand": "Porsche",
+    "model": "Cayenne Turbo",
+    "year": 2024,
+    "category": "Ultra Luxury",
+    "seatingCapacity": 5,
+    "fuelType": "Petrol",
+    "transmission": "Automatic",
+    "pricePerDay": 68000,
+    "pricePerHour": 9500,
+    "location": "Bengaluru",
+    "availability": true,
+    "rating": 4.8,
+    "reviewCount": 27,
+    "description": "The Porsche Cayenne Turbo redefines what an SUV can be. Sport Chrono Package, adaptive air suspension, PCCB ceramic brakes, and a 4.0L twin-turbo V8 with 550 hp make every drive extraordinary.",
+    "features": [
+      "Sport Chrono",
+      "Air Suspension",
+      "BOSE Surround",
+      "Panoramic Sunroof"
+    ],
+    "isPremium": true,
+    "legacyId": "P4",
+    "sortOrder": 19,
+    "image": {
+      "url": "/cars/p-4.png",
+      "publicId": ""
+    }
+  },
+  {
+    "brand": "Mercedes-Benz",
+    "model": "Maybach S680",
+    "year": 2024,
+    "category": "Ultra Luxury",
+    "seatingCapacity": 4,
+    "fuelType": "Petrol",
+    "transmission": "Automatic",
+    "pricePerDay": 75000,
+    "pricePerHour": 11000,
+    "location": "Delhi",
+    "availability": true,
+    "rating": 4.9,
+    "reviewCount": 21,
+    "description": "The Mercedes-Maybach S680 is the ultimate expression of luxury mobility. Executive rear seats recline to 43.5°, a foldable table and refrigerator are standard, and the Burmester 4D Surround Sound system is unparalleled.",
+    "features": [
+      "Executive Rear Suite",
+      "Burmester 4D Sound",
+      "Magic Body Control",
+      "First-Class Seats"
+    ],
+    "isPremium": true,
+    "legacyId": "P5",
+    "sortOrder": 20,
+    "image": {
+      "url": "/cars/p-5.png",
+      "publicId": ""
+    }
+  },
+  {
+    "brand": "Ferrari",
+    "model": "Roma",
+    "year": 2024,
+    "category": "Ultra Luxury",
+    "seatingCapacity": 2,
+    "fuelType": "Petrol",
+    "transmission": "Automatic",
+    "pricePerDay": 100000,
+    "pricePerHour": 15000,
+    "location": "Mumbai",
+    "availability": true,
+    "rating": 5,
+    "reviewCount": 7,
+    "description": "The Ferrari Roma is the most romantic Ferrari of the modern era — a grand touring 2+ coupé with a 620 hp 3.9L twin-turbo V8, an 8-speed DCT, and bodywork designed to stir the soul. Available exclusively for select occasions.",
+    "features": [
+      "620hp V8",
+      "Manettino Dial",
+      "Apple CarPlay",
+      "Ferrari Dynamic Enhancer"
+    ],
+    "isPremium": true,
+    "legacyId": "P6",
+    "sortOrder": 21,
+    "image": {
+      "url": "/cars/p-6.png",
+      "publicId": ""
+    }
+  }
+]
